@@ -63,4 +63,5 @@ function markStaging(html) {
 
 walk(out);
 writeFileSync(path.join(out, "robots.txt"), "User-agent: *\nDisallow: /\n");
+writeFileSync(path.join(out, ".nojekyll"), "");
 console.log(`Staging site written to ${out}`);

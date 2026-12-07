@@ -694,6 +694,10 @@ main,
   color: var(--ink);
 }
 
+.prose strong.interview-emphasis em {
+  font-weight: 600;
+}
+
 .prose a {
   border-bottom: 1px solid currentColor;
   transition: opacity 0.3s var(--ease);

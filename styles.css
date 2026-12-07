@@ -542,6 +542,10 @@ main,
   animation: none;
 }
 
+.interview-prose.article-close .passage-cta {
+  margin-top: 4.75rem;
+}
+
 .notify-form {
   display: grid;
   grid-template-columns: 1fr auto;
